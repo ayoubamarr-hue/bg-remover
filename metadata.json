@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Studio",
+  "description": "An all-in-one AI-powered web app to remove backgrounds, edit images with text prompts using Gemini, and generate new visuals from your imagination with Imagen.",
+  "requestFramePermissions": []
+}
